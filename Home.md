@@ -25,4 +25,5 @@ Private
 Protected
 Public
 Please go through below url to get more idea about access specifiers.
+https://github.com/praveenkumarmutcharla/Images/blob/main/AccessSpecifiersTable.png
 
